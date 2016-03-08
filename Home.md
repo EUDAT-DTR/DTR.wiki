@@ -1,5 +1,3 @@
-Welcome to the EUDAT-DTR wiki!
-
 ## EUDAT-DTR Instances
 At the moment, there is only one instance running the prototype code of the service:
 * http://84.88.53.198:8080
