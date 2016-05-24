@@ -5,6 +5,7 @@ At the moment, there is only one instance running the prototype code of the serv
 
 ## Documentation
 * [User Guide](User-Guide)
+* [API](API)
 
 ## The Team
 People in charge of advancing the service:
